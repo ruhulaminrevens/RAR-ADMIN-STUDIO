@@ -2,12 +2,12 @@
 
 Branded sign-in page, modern wp-admin design, role-aware **Command Center** dashboard, per-role menu cleanup and sign-in protection for the Nabiad WooCommerce store (nabiad.com).
 
-Version 1.0.0 · WordPress 6.5+ (tested 7.1.3) · WooCommerce 8.0+ (tested 11.2.1) · PHP 7.4+ (tested 8.3) · HPOS on and off.
+Version 1.0.1 · WordPress 6.5+ (tested 7.1.3) · WooCommerce 8.0+ (tested 11.2.1) · PHP 7.4+ (tested 8.3) · HPOS on and off.
 
 ## Install / update (Hostinger)
 
 1. **Back up first**: hPanel → Files → Backups (or download `wp-content/plugins`) and export the database in phpMyAdmin.
-2. WordPress → Plugins → Add Plugin → Upload Plugin → choose `rar-admin-studio-v1.0.0.zip` → Install → Activate.
+2. WordPress → Plugins → Add Plugin → Upload Plugin → choose `rar-admin-studio-v1.0.1.zip` → Install → Activate.
 3. LiteSpeed Cache → Toolbox → Purge All (so the admin bar and sign-in page load the new CSS).
 4. Settings → **Admin Studio**:
    - Brand: upload a light/white logo for the dark panel; check the three colours.

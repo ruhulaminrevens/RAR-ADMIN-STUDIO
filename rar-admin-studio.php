@@ -3,7 +3,7 @@
  * Plugin Name:       RAR Admin Studio
  * Plugin URI:        https://nabiad.com/
  * Description:       Branded sign-in page, a modern wp-admin design, a role-aware Command Center dashboard, menu cleanup per role and sign-in protection for WooCommerce stores.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            Ruhul Amin Revens
  * Requires at least: 6.5
  * Requires PHP:      7.4
@@ -19,7 +19,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'RAR_AS_VERSION', '1.0.0' );
+define( 'RAR_AS_VERSION', '1.0.1' );
 define( 'RAR_AS_FILE', __FILE__ );
 define( 'RAR_AS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'RAR_AS_URL', plugin_dir_url( __FILE__ ) );

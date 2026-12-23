@@ -174,6 +174,15 @@ class RAR_AS_Guard {
 	/* ------------------------------------------------------------- Hooks */
 
 	/**
+	 * Whether this sign-in is counted here. A form with its own limiter (the RAR Woo
+	 * Stock & Order staff app) returns false, so one wrong password is never counted by two
+	 * limiters with different limits and pause times.
+	 */
+	private static function applies() {
+		return (bool) apply_filters( 'rar_as_guard_applies', true );
+	}
+
+	/**
 	 * Runs after WordPress (and other plugins) checked the password.
 	 *
 	 * @param WP_User|WP_Error|null $user     Result so far.
@@ -181,7 +190,7 @@ class RAR_AS_Guard {
 	 * @param string                $password Submitted password.
 	 */
 	public static function authenticate( $user, $username, $password ) {
-		if ( '' === trim( (string) $username ) ) {
+		if ( '' === trim( (string) $username ) || ! self::applies() ) {
 			return $user;
 		}
 		$ip   = self::ip();
@@ -242,7 +251,7 @@ class RAR_AS_Guard {
 				return;
 			}
 		}
-		if ( '' === trim( (string) $username ) ) {
+		if ( '' === trim( (string) $username ) || ! self::applies() ) {
 			return;
 		}
 		$ip  = self::ip();

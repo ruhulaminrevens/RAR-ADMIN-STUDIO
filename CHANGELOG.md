@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 — 2026-12-23
+- Filter `rar_as_guard_applies`: a sign-in form with its own limiter can opt out. RAR Woo Stock & Order 1.6.1 uses it for `/staff/`, so staff are no longer locked by two limiters. wp-login.php and My Account are protected as before.
+
 ## 1.0.0 — 2026-10-15
 First release.
 - Branded sign-in page (brand panel, logo, headline, optional photo, Caps Lock hint, busy state).
